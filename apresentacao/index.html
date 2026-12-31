@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala Vermelha · O guia de bolso do plantão</title>
+<meta name="description" content="Condutas atualizadas, doses calculadas pelo peso, PCR adulto e criança, ECG e condução passo a passo — no bolso, para o plantão de PS e UTI.">
+<meta name="theme-color" content="#10232B">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:title" content="Sala Vermelha · O guia de bolso do plantão">
+<meta property="og:description" content="Cada paciente é o amor de alguém.">
+<meta property="og:image" content="https://arthuralberth.github.io/salavermelha/icon-512.png">
+<style>
+  :root{--bg:#10232B;--bg2:#0B1A20;--ink:#E4EEF0;--mut:#8FA9B1;--line:#21404B;--go:#0A7A5C;--red:#E5383B;--paper:#F4F7F7;--ink2:#14262D}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink2);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:980px;margin:0 auto;padding:0 22px}
+  /* topo */
+  .hero{background:var(--bg);color:var(--ink);padding:44px 0 0;overflow:hidden}
+  .hero .wrap{display:grid;gap:28px;align-items:end}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand img{width:64px;height:64px;border-radius:17px;box-shadow:0 12px 30px rgba(229,56,59,.35)}
+  .brand b{font-size:22px}.brand small{display:block;color:var(--mut);font-size:13.5px}
+  h1{font-size:clamp(32px,7vw,52px);line-height:1.05;letter-spacing:-.025em;margin:22px 0 12px;max-width:14ch}
+  .lede{color:#B9CDD2;font-size:17.5px;max-width:46ch;margin:0 0 22px}
+  .cta{display:inline-flex;align-items:center;gap:10px;background:var(--go);color:#fff;text-decoration:none;font-weight:700;font-size:16.5px;padding:15px 22px;border-radius:14px;min-height:54px}
+  .cta:focus-visible,.ghost:focus-visible{outline:3px solid #7fd8bd;outline-offset:3px}
+  .ghost{display:inline-flex;align-items:center;min-height:54px;padding:0 6px;margin-left:10px;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--line)}
+  .ecg{display:block;width:100%;height:64px;margin-top:34px}
+  .ecg path{stroke:var(--red);stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3s ease-out .2s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.ecg path{animation:none;stroke-dashoffset:0}}
+  /* números */
+  .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line)}
+  .nums div{background:var(--bg2);padding:18px 10px;text-align:center}
+  .nums b{display:block;font-size:28px;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+  .nums span{font-size:13px;color:var(--mut)}
+  /* seções */
+  section{padding:56px 0 8px}
+  h2{font-size:clamp(24px,4.6vw,34px);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px;max-width:22ch}
+  .sub{color:#4C646C;max-width:58ch;margin:0 0 26px}
+  .feat{display:grid;gap:26px;align-items:center;margin:0 0 54px}
+  .feat img{width:100%;max-width:300px;border-radius:26px;box-shadow:0 22px 50px rgba(16,35,43,.25);border:6px solid var(--bg);justify-self:center}
+  .feat h3{font-size:22px;margin:0 0 8px;letter-spacing:-.01em}
+  .feat p{margin:0 0 10px;color:#33484F}
+  .feat ul{margin:0;padding-left:20px;color:#33484F}.feat li{margin:4px 0}
+  .tag{display:inline-block;font-size:12.5px;font-weight:700;color:var(--go);background:#E1F2EC;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+  .tag.ped{color:#9D174D;background:#FCE7F3}
+  .grid{display:grid;gap:12px;margin:0 0 20px}
+  .card{background:#fff;border:1px solid #DCE6E8;border-radius:16px;padding:18px}
+  .card b{display:block;font-size:17px;margin-bottom:4px}.card p{margin:0;color:#4C646C;font-size:15px}
+  .safe{background:var(--bg);color:var(--ink);border-radius:22px;padding:26px 22px;margin:10px 0 0}
+  .safe h2{color:#fff}.safe p,.safe li{color:#B9CDD2}.safe ul{margin:8px 0 0;padding-left:20px}.safe li{margin:6px 0}
+  .end{text-align:center;padding:60px 0 50px}
+  .end h2{margin:0 auto 10px}.end p{color:#4C646C;margin:0 auto 22px;max-width:44ch}
+  .end small{display:block;margin-top:12px;color:#6B8188}
+  footer{border-top:1px solid #DCE6E8;padding:20px 0 34px;color:#6B8188;font-size:13px;text-align:center}
+  @media (min-width:760px){
+    .feat{grid-template-columns:300px 1fr;gap:48px}
+    .feat.r{grid-template-columns:1fr 300px}.feat.r img{order:2}
+    .grid{grid-template-columns:repeat(3,1fr)}
+    .nums{grid-template-columns:repeat(6,1fr)}
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand"><img src="../icon-512.png" alt=""><div><b>Sala Vermelha</b><small>por Arthur Ramos</small></div></div>
+      <h1>O plantão inteiro, no seu bolso.</h1>
+      <p class="lede">Condutas atualizadas, doses calculadas pelo peso e condução passo a passo das emergências — para o PS e a UTI, adulto e pediátrico. Feito por quem está no plantão, para errar menos quando cada minuto conta.</p>
+      <a class="cta" href="#pedir">Quero usar no meu plantão</a><a class="ghost" href="#por-dentro">Ver por dentro</a>
+    </div>
+  </div>
+  <svg class="ecg" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 H300 l12 -6 l10 6 H360 l9 -34 l11 56 l9 -22 H470 l16 -10 l16 10 H760 l12 -6 l10 6 H820 l9 -34 l11 56 l9 -22 H930 l16 -10 l16 10 H1200"/></svg>
+  <div class="nums">
+    <div><b>82</b><span>condutas adulto</span></div>
+    <div><b>50</b><span>doses pediátricas</span></div>
+    <div><b>20</b><span>conduções passo a passo</span></div>
+    <div><b>26</b><span>escores</span></div>
+    <div><b>171</b><span>CIDs</span></div>
+    <div><b>19</b><span>áreas</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="por-dentro">
+    <h2>Pensado para a hora mais difícil do plantão</h2>
+    <p class="sub">Tudo abre em poucos toques, com letras grandes e cores que você reconhece de longe. Vermelho só aparece quando é emergência.</p>
+
+    <div class="feat">
+      <img src="../img/tela-pcr.jpg" alt="Tela da PCR criança com cronômetro, doses e próximas ações" loading="lazy">
+      <div>
+        <span class="tag">PCR adulto e criança</span>
+        <h3>A parada conduzida do primeiro ao último minuto</h3>
+        <p>Dois botões: PCR ADULTO ou PCR CRIANÇA. O app marca o tempo, avisa a troca do massageador e a hora da adrenalina, e mostra a próxima ação conforme o ritmo.</p>
+        <ul>
+          <li>Na criança, todas as doses saem pelo peso (ou pela idade), já em mL</li>
+          <li>Os 5H e 5T viram botões — e o app cobra o que ainda não foi checado</li>
+          <li>Registro do atendimento pronto para copiar</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feat r">
+      <img src="../img/tela-ped.jpg" alt="Tela de doses rápidas pediátricas para 12 kg" loading="lazy">
+      <div>
+        <span class="tag ped">Pediatria</span>
+        <h3>Dose de criança sem conta de cabeça</h3>
+        <p>Digite o peso e as doses mais usadas do PS aparecem na hora, em mg, mL e gotas — com a dose máxima e as restrições de idade já aplicadas.</p>
+        <ul>
+          <li>Antitérmicos, antibióticos, corticoide, salbutamol, adrenalina e mais</li>
+          <li>Crupe com condução passo a passo, da gravidade à via aérea</li>
+          <li>Sinais de falência respiratória para agir antes da parada</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feat">
+      <img src="../img/tela-home.jpg" alt="Tela inicial do app Sala Vermelha" loading="lazy">
+      <div>
+        <span class="tag">Do adulto à UTI</span>
+        <h3>Condutas atualizadas, com a fonte de cada uma</h3>
+        <p>Prescrições prontas para copiar, escores, eletrólitos, drogas em bomba de infusão, procedimentos, antibióticos e CID — com as diretrizes mais recentes citadas em cada quadro.</p>
+        <ul>
+          <li>Condução passo a passo de sepse, SCA, AVC, CAD, anafilaxia e outras</li>
+          <li>ECG guiado, leitura por foto com IA e ECG seriado na dor torácica</li>
+          <li>Busca única: digite a queixa, a doença ou o remédio</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Por que ele existe</h2>
+    <div class="grid">
+      <div class="card"><b>O plantão não espera</b><p>Na emergência, a dose certa e o próximo passo precisam estar a um toque — não numa busca no meio do caos.</p></div>
+      <div class="card"><b>Criança não é adulto pequeno</b><p>Doses por peso, tubo pela idade e o lembrete de que na criança a parada quase sempre começa pela respiração.</p></div>
+      <div class="card"><b>Checar salva vidas</b><p>Listas que cobram o que falta — causas reversíveis, ECG seriado, troponina — para nada passar batido.</p></div>
+    </div>
+    <div class="safe">
+      <h2>Seguro por princípio</h2>
+      <ul>
+        <li>Não guarda nome, documento nem foto de paciente</li>
+        <li>Cada conduta traz a diretriz de onde veio</li>
+        <li>É ferramenta de apoio: a decisão é sempre do profissional</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="end" id="pedir">
+    <h2>Quer usar a Sala Vermelha no seu plantão?</h2>
+    <p>Mande um e-mail contando quem você é e onde atende. Eu envio o acesso.</p>
+    <a class="cta" href="mailto:arthuralberth@gmail.com?subject=Quero%20usar%20a%20Sala%20Vermelha&amp;body=Ol%C3%A1%2C%20Arthur!%0A%0AGostaria%20de%20usar%20a%20Sala%20Vermelha.%0A%0ANome%3A%20%0AForma%C3%A7%C3%A3o%20(m%C3%A9dico%2C%20residente%2C%20interno%2C%20enfermeiro...)%3A%20%0AOnde%20atendo%20(cidade%2Fhospital)%3A%20%0A%0AObrigado!">Clique aqui e peça para usar</a>
+    <small>Respondo em até 24 horas.</small>
+  </section>
+</main>
+<footer>Sala Vermelha · Cada paciente é o amor de alguém. · © 2026 Arthur Alberth Lopes Ramos. Todos os direitos reservados.</footer>
+</body>
+</html>

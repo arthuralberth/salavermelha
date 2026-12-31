@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arthur Ramos · Criador da Sala Vermelha</title>
+<meta name="description" content="Criador do app Sala Vermelha, o guia de bolso do plantão. Salve uma vida.">
+<meta name="theme-color" content="#10232B">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:title" content="Arthur Ramos · Criador da Sala Vermelha">
+<meta property="og:description" content="Salve uma vida. Conheça o app Sala Vermelha.">
+<meta property="og:image" content="https://arthuralberth.github.io/salavermelha/icon-512.png">
+<style>
+  :root{--bg:#10232B;--ink:#E4EEF0;--mut:#8FA9B1;--line:#21404B;--go:#0A7A5C;--red:#E5383B}
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:440px;margin:0 auto;padding:40px 22px 32px;display:flex;flex-direction:column;align-items:center;text-align:center;min-height:100vh}
+  .logo{width:104px;height:104px;border-radius:26px;box-shadow:0 16px 40px rgba(229,56,59,.35)}
+  h1{margin:18px 0 2px;font-size:26px;letter-spacing:-.01em}
+  .role{margin:0;color:var(--mut);font-size:15.5px}
+  .call{margin:22px 0 6px;font-size:30px;font-weight:800;line-height:1.15;letter-spacing:-.02em}
+  .call span{color:var(--red)}
+  .slogan{margin:0 0 26px;color:var(--mut);font-style:italic;font-size:14.5px}
+  svg.ecg{width:100%;height:42px;margin:0 0 22px}
+  svg.ecg path{stroke:var(--go);stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:640;stroke-dashoffset:640;animation:draw 2.4s ease-out .3s forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){svg.ecg path{animation:none;stroke-dashoffset:0}}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;margin:0 0 12px;padding:14px 18px;border-radius:16px;font-size:17px;font-weight:700;text-decoration:none;transition:transform .12s}
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:22px;height:22px;flex:none}
+  .main{background:var(--go);color:#fff}
+  .sec{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+  .btn:focus-visible{outline:3px solid #7fd8bd;outline-offset:3px}
+  .note{color:var(--mut);font-size:13px;margin:2px 0 0}
+  footer{margin-top:auto;padding-top:36px;color:#5f7c85;font-size:12px}
+</style>
+</head>
+<body>
+<main>
+  <img class="logo" src="../icon-512.png" alt="Ícone do app Sala Vermelha">
+  <h1>Arthur Ramos</h1>
+  <p class="role">Criador do app Sala Vermelha</p>
+  <p class="call">Salve uma <span>vida</span>.</p>
+  <p class="slogan">Cada paciente é o amor de alguém.</p>
+  <svg class="ecg" viewBox="0 0 400 42" aria-hidden="true"><path d="M0 26 H120 l8 -4 l6 4 H160 l6 -22 l7 36 l6 -14 H232 l10 -6 l10 6 H400"/></svg>
+  <a class="btn main" href="../apresentacao/">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5 12 20.5l-8-8A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 8 5.9z"/></svg>
+    Conheça a Sala Vermelha
+  </a>
+  <a class="btn sec" href="mailto:arthuralberth@gmail.com?subject=Quero%20usar%20a%20Sala%20Vermelha&amp;body=Ol%C3%A1%2C%20Arthur!%0A%0AGostaria%20de%20usar%20a%20Sala%20Vermelha.%0A%0ANome%3A%20%0AForma%C3%A7%C3%A3o%20(m%C3%A9dico%2C%20residente%2C%20interno%2C%20enfermeiro...)%3A%20%0AOnde%20atendo%20(cidade%2Fhospital)%3A%20%0A%0AObrigado!">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    Clique aqui e peça para usar
+  </a>
+  <p class="note">Respondo em até 24 horas.</p>
+  <footer>© 2026 Arthur Alberth Lopes Ramos</footer>
+</main>
+</body>
+</html>
