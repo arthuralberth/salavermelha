@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sala Vermelha</title>
+<meta name="description" content="Guia de bolso para o plantão de PS e UTI — por Arthur Ramos">
+<meta name="theme-color" content="#10232B">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Sala Vermelha">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+  html,body{margin:0;height:100%;background:#10232B;color:#E4EEF0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;box-sizing:border-box}
+  img{width:96px;height:96px;border-radius:22px;box-shadow:0 14px 34px rgba(183,28,43,.45)}
+  h1{margin:6px 0 0;font-size:26px}
+  p{margin:0;color:#8FA9B1}
+  a{display:inline-block;margin-top:10px;padding:14px 22px;border-radius:12px;background:#0A7A5C;color:#fff;text-decoration:none;font-weight:700}
+  small{color:#8FA9B1;max-width:340px}
+</style>
+</head>
+<body>
+<main>
+  <img src="icon-512.png" alt="">
+  <h1>Sala Vermelha</h1>
+  <p>Cada paciente é o amor de alguém.</p>
+  <a id="go" href="https://claude.ai/artifact/HLYkSRuqKSaQZ6i4gYg5jX">Abrir o app</a>
+  <small id="msg">Abrindo…</small>
+</main>
+<script>
+  const APP = "https://claude.ai/artifact/HLYkSRuqKSaQZ6i4gYg5jX";
+  const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const veioDoIcone = instalado || new URLSearchParams(location.search).has("abrir");
+  if (veioDoIcone) { setTimeout(() => location.replace(APP), 250); }
+  else {
+    document.getElementById("msg").textContent =
+      "Para ter o ícone na tela inicial: Android (Chrome) → menu ⋮ → Adicionar à tela inicial. iPhone (Safari) → Compartilhar → Adicionar à Tela de Início. Depois, abra sempre pelo ícone.";
+  }
+</script>
+</body>
+</html>
