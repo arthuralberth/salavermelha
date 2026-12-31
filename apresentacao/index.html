@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sala Vermelha · O guia de bolso do plantão</title>
-<meta name="description" content="Condutas atualizadas, doses calculadas pelo peso, PCR adulto e criança, ECG e condução passo a passo — no bolso, para o plantão de PS e UTI.">
+<meta name="description" content="ECG por foto com IA e medição do traçado, condutas atualizadas, doses calculadas pelo peso, PCR adulto e criança, ECG e condução passo a passo — no bolso, para o plantão de PS e UTI.">
 <meta name="theme-color" content="#10232B">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -57,6 +57,21 @@
   .end{text-align:center;padding:60px 0 50px}
   .end h2{margin:0 auto 10px}.end p{color:#4C646C;margin:0 auto 22px;max-width:44ch}
   .end small{display:block;margin-top:12px;color:#6B8188}
+
+  .ecgB{background:linear-gradient(180deg,var(--bg2),var(--bg));color:var(--ink);padding:56px 0 46px}
+  .ecgB h2{color:#fff;max-width:24ch}
+  .sub2{color:#B9CDD2;max-width:60ch;margin:0 0 26px}
+  .tg{background:rgba(229,56,59,.16);color:#ff8a8c}
+  .shots{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin:0 -2px}
+  .shots figure{margin:0;scroll-snap-align:start}
+  .shots img{width:100%;border-radius:22px;border:6px solid #050d10;box-shadow:0 20px 44px rgba(0,0,0,.4)}
+  .shots figcaption{font-size:14px;color:#B9CDD2;margin-top:12px;line-height:1.45}
+  .shots figcaption b{display:block;color:#fff;font-size:16px;margin-bottom:2px}
+  .ecgL{display:grid;gap:10px;margin:22px 0 0}
+  .ecgL div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:rgba(255,255,255,.03)}
+  .ecgL b{display:block;color:#fff;font-size:15.5px;margin-bottom:2px}.ecgL span{color:#B9CDD2;font-size:14px}
+  .fine{font-size:12.5px;color:#7D979F;margin:18px 0 0;max-width:70ch}
+  @media (min-width:760px){.shots{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}.ecgL{grid-template-columns:1fr 1fr}}
   footer{border-top:1px solid #DCE6E8;padding:20px 0 34px;color:#6B8188;font-size:13px;text-align:center}
   @media (min-width:760px){
     .feat{grid-template-columns:300px 1fr;gap:48px}
@@ -72,8 +87,8 @@
     <div>
       <div class="brand"><img src="../icon-512.png" alt=""><div><b>Sala Vermelha</b><small>por Arthur Ramos</small></div></div>
       <h1>O plantão inteiro, no seu bolso.</h1>
-      <p class="lede">Condutas atualizadas, doses calculadas pelo peso e condução passo a passo das emergências — para o PS e a UTI, adulto e pediátrico. Feito por quem está no plantão, para errar menos quando cada minuto conta.</p>
-      <a class="cta" href="#pedir">Quero usar no meu plantão</a><a class="ghost" href="#por-dentro">Ver por dentro</a>
+      <p class="lede">Leitura de ECG por foto, condutas atualizadas, doses calculadas pelo peso e condução passo a passo das emergências — para o PS e a UTI, adulto e pediátrico. Feito por quem está no plantão, para errar menos quando cada minuto conta.</p>
+      <a class="cta" href="#pedir">Quero usar no meu plantão</a><a class="ghost" href="#ecg">Ver o ECG por foto</a>
     </div>
   </div>
   <svg class="ecg" viewBox="0 0 1200 64" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 H300 l12 -6 l10 6 H360 l9 -34 l11 56 l9 -22 H470 l16 -10 l16 10 H760 l12 -6 l10 6 H820 l9 -34 l11 56 l9 -22 H930 l16 -10 l16 10 H1200"/></svg>
@@ -87,6 +102,26 @@
   </div>
 </header>
 
+
+<section class="ecgB" id="ecg">
+  <div class="wrap">
+    <span class="tag tg">ECG por foto</span>
+    <h2>Fotografe o ECG. O app lê, mede e avisa o que não pode passar.</h2>
+    <p class="sub2">Duas leituras independentes do mesmo traçado: a inteligência artificial interpreta a imagem e um algoritmo mede o ST direto no papel milimetrado. Quando as duas discordam, você fica sabendo.</p>
+    <div class="shots">
+      <figure><img src="../img/ecg-foto.jpg" alt="Tela de envio da foto do ECG com contexto clínico e checagem da foto" loading="lazy"><figcaption><b>1. Foto e contexto</b>Queixa, K⁺ e medicações entram na leitura. O app confere nitidez, luz e reflexo e endireita a foto torta.</figcaption></figure>
+      <figure><img src="../img/ecg-medida.jpg" alt="Medição automática do ST em cada derivação" loading="lazy"><figcaption><b>2. Medição do traçado</b>Acha a grade e o ganho, segue a linha e mede o ST no ponto J nas 12 derivações, com os critérios de supra, aVR e IAM posterior.</figcaption></figure>
+      <figure><img src="../img/ecg-laudo.jpg" alt="Achados críticos, laudo e revisão de segurança" loading="lazy"><figcaption><b>3. Laudo e conduta</b>Achados que mudam a conduta com botão direto para o protocolo, laudo pronto para copiar e uma segunda revisão focada no que mata.</figcaption></figure>
+    </div>
+    <div class="ecgL">
+      <div><b>Leitura dupla</b><span>uma segunda análise procura oclusão sem supra clássico (De Winter, T hiperaguda, posterior), hipercalemia, QT longo, bloqueios, Brugada e troca de eletrodos</span></div>
+      <div><b>Compara com o ECG anterior</b><span>diz o que é novo — supra, infra ou T invertida que não existia</span></div>
+      <div><b>ECG seriado na dor torácica</b><span>alarme para repetir o ECG a cada 15–30 min, lembrete da 2ª troponina e aviso antes de dar alta com o protocolo incompleto</span></div>
+      <div><b>Também sem foto</b><span>analisador guiado passo a passo: frequência, ritmo, eixo, intervalos e laudo</span></div>
+    </div>
+    <p class="fine">Telas de exemplo com um ECG de demonstração. A medição do traçado é experimental e toda leitura é apoio à decisão: confira sempre no papel. A foto não é guardada.</p>
+  </div>
+</section>
 <main class="wrap">
   <section id="por-dentro">
     <h2>Pensado para a hora mais difícil do plantão</h2>
@@ -128,7 +163,7 @@
         <p>Prescrições prontas para copiar, escores, eletrólitos, drogas em bomba de infusão, procedimentos, antibióticos e CID — com as diretrizes mais recentes citadas em cada quadro.</p>
         <ul>
           <li>Condução passo a passo de sepse, SCA, AVC, CAD, anafilaxia e outras</li>
-          <li>ECG guiado, leitura por foto com IA e ECG seriado na dor torácica</li>
+          <li>Eletrólitos, escores e drogas vasoativas com cálculo pronto</li>
           <li>Busca única: digite a queixa, a doença ou o remédio</li>
         </ul>
       </div>
